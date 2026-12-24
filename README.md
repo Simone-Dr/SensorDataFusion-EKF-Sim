@@ -10,8 +10,9 @@ The simulator generates the true path of a car on a mountain pass and simulates 
 
 $$
 \begin{aligned}
-\rho &= \sqrt{(x-x_s)^2+(y-y_s)^2+(z-z_s)^2-z_s^2}+\varepsilon_\rho,\\
-\phi &= \operatorname{atan2}(y-y_s,x-x_s)+\varepsilon_\phi.
+\rho &= \sqrt{(x-x_s)^2+(y-y_s)^2+(z-z_s)^2-z_s^2}
++\varepsilon_\rho,\\
+\phi &= \mathrm{atan2}(y-y_s,x-x_s)+\varepsilon_\phi.
 \end{aligned}
 $$
 
