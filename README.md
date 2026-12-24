@@ -30,7 +30,7 @@ From the repository root, use uv with Python 3.10 or later.
 uv sync
 ```
 
-The optional dashboard requires a graphical desktop with OpenGL support.
+The dashboard requires a graphical desktop with OpenGL support.
 
 ```sh
 uv run --extra pyqtgraph-demo python examples/pyqtgraph_dashboard.py
